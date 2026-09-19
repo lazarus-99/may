@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1 año juntos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="gate" id="gate">
+  <form class="gate__card" id="gateForm" autocomplete="off">
+    <span class="gate__icon">🔒</span>
+    <h2 class="gate__title">Antes de entrar...</h2>
+    <p class="gate__text">Para poder pasar, dime: ¿qué día empezó todo? 💛</p>
+    <div class="gate__fields">
+      <div class="gate__field">
+        <label for="gateDay">Día</label>
+        <input type="number" id="gateDay" inputmode="numeric" min="1" max="31" required>
+      </div>
+      <div class="gate__field">
+        <label for="gateMonth">Mes</label>
+        <input type="number" id="gateMonth" inputmode="numeric" min="1" max="12" required>
+      </div>
+    </div>
+    <button type="submit" class="gate__submit">Entrar</button>
+    <p class="gate__error" id="gateError">Esa no es la fecha... ¡inténtalo de nuevo! 🥺</p>
+  </form>
+</div>
+
+<div class="track" id="track">
+
+  <!-- Panel 1: Portada -->
+  <section class="panel panel--cover">
+    <div class="photo-frame">
+      <img src="images/portada.jpg" alt="Foto de portada" onerror="this.parentElement.classList.add('photo-frame--empty')">
+      <span class="photo-frame__hint">Agrega aquí tu foto favorita<br><small>images/portada.jpg</small></span>
+    </div>
+    <h1 class="title-script">1 año juntos</h1>
+    <p class="subtitle">Nadie nos avisó que el destino tenía este plan: sin buscarlo, la vida hizo que coincidiéramos. ✨</p>
+    <div class="swipe-hint">
+      <span>Desliza</span>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+    </div>
+  </section>
+
+  <!-- Panel 2: Momento 1 -->
+  <section class="panel panel--moment">
+    <div class="photo-frame photo-frame--moment">
+      <img src="images/momento-1.jpg" alt="Momento 1" onerror="this.parentElement.classList.add('photo-frame--empty')">
+      <span class="photo-frame__hint">images/momento-1.jpg</span>
+    </div>
+    <p class="moment-kicker">Los momentos compartidos 💛</p>
+    <p class="moment-phrase">Cada viaje, cada aventura, cada instante simple se vuelve especial por una sola razón: poder vivirlo a tu lado. 🌍</p>
+  </section>
+
+  <!-- Panel 3: Momento 2 -->
+  <section class="panel panel--moment">
+    <div class="photo-frame photo-frame--moment">
+      <img src="images/momento-2.jpg" alt="Momento 2" onerror="this.parentElement.classList.add('photo-frame--empty')">
+      <span class="photo-frame__hint">images/momento-2.jpg</span>
+    </div>
+    <p class="moment-phrase">Cada día aprendo un poco más a decirte lo que siento, porque mereces sentirte amada en cada palabra y en cada gesto. 💛</p>
+  </section>
+
+  <!-- Panel 4: Momento 3 -->
+  <section class="panel panel--moment">
+    <div class="photo-frame photo-frame--moment">
+      <img src="images/momento-3.jpg" alt="Momento 3" onerror="this.parentElement.classList.add('photo-frame--empty')">
+      <span class="photo-frame__hint">images/momento-3.jpg</span>
+    </div>
+    <p class="moment-phrase">Desde aquel momento no hemos dejado de construir algo que sigue creciendo: nosotros, apoyándonos para seguir adelante juntos. 🌱</p>
+  </section>
+
+  <!-- Panel 5: Momento 4 -->
+  <section class="panel panel--moment">
+    <div class="photo-frame photo-frame--moment">
+      <img src="images/momento-4.jpg" alt="Momento 4" onerror="this.parentElement.classList.add('photo-frame--empty')">
+      <span class="photo-frame__hint">images/momento-4.jpg</span>
+    </div>
+    <p class="moment-phrase">Sé que eres independiente y que no necesitas que te salve nadie, pero quiero que sepas: aquí estoy, y nunca vas a estar sola. 🫂</p>
+  </section>
+
+  <!-- Panel 6: Cierre - árbol de corazones + contador -->
+  <section class="panel panel--closing">
+    <div class="heart-tree">
+      <svg viewBox="0 0 200 210" class="heart-tree__svg">
+        <defs>
+          <linearGradient id="trunkGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#8a5a3a"/>
+            <stop offset="100%" stop-color="#6b4226"/>
+          </linearGradient>
+          <path id="heartShape" d="M0,-3 C-1.5,-7 -8,-7 -8,-1.5 C-8,3.5 -3,6.5 0,10 C3,6.5 8,3.5 8,-1.5 C8,-7 1.5,-7 0,-3 Z"/>
+        </defs>
+
+        <ellipse cx="100" cy="203" rx="90" ry="6" fill="#f3d9b8" opacity="0.5"/>
+
+        <path d="M94,204 C92,160 90,120 98,70 C106,120 104,160 106,204 Z" fill="url(#trunkGrad)"/>
+        <path d="M99,90 C78,80 55,68 35,66" stroke="#6b4226" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M100,85 C122,72 145,64 165,64" stroke="#6b4226" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M98,70 C96,55 96,40 100,25" stroke="#6b4226" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+        <g fill="#e0607e">
+          <use href="#heartShape" x="35" y="60" transform="scale(1.3)" transform-origin="35 60"/>
+          <use href="#heartShape" x="55" y="45" transform="scale(1.6)" transform-origin="55 45"/>
+          <use href="#heartShape" x="75" y="30" transform="scale(1.4)" transform-origin="75 30"/>
+          <use href="#heartShape" x="100" y="20" transform="scale(1.8)" transform-origin="100 20"/>
+          <use href="#heartShape" x="125" y="30" transform="scale(1.4)" transform-origin="125 30"/>
+          <use href="#heartShape" x="145" y="48" transform="scale(1.6)" transform-origin="145 48"/>
+          <use href="#heartShape" x="165" y="62" transform="scale(1.3)" transform-origin="165 62"/>
+          <use href="#heartShape" x="60" y="65" transform="scale(1.2)" transform-origin="60 65"/>
+          <use href="#heartShape" x="140" y="68" transform="scale(1.2)" transform-origin="140 68"/>
+          <use href="#heartShape" x="102.5" y="67.1" transform="scale(1.52)" transform-origin="102.5 67.1"/>
+          <use href="#heartShape" x="56.8" y="33.9" transform="scale(1.11)" transform-origin="56.8 33.9"/>
+          <use href="#heartShape" x="48.5" y="14.2" transform="scale(1.32)" transform-origin="48.5 14.2"/>
+          <use href="#heartShape" x="55.3" y="73.9" transform="scale(1.18)" transform-origin="55.3 73.9"/>
+          <use href="#heartShape" x="75.1" y="64.0" transform="scale(1.5)" transform-origin="75.1 64.0"/>
+          <use href="#heartShape" x="165.4" y="20.3" transform="scale(1.08)" transform-origin="165.4 20.3"/>
+          <use href="#heartShape" x="89.9" y="24.3" transform="scale(1.51)" transform-origin="89.9 24.3"/>
+          <use href="#heartShape" x="70.1" y="16.1" transform="scale(1.05)" transform-origin="70.1 16.1"/>
+        </g>
+        <g fill="#f2a4b5">
+          <use href="#heartShape" x="45" y="48" transform="scale(1.1)" transform-origin="45 48"/>
+          <use href="#heartShape" x="88" y="35" transform="scale(1.3)" transform-origin="88 35"/>
+          <use href="#heartShape" x="112" y="42" transform="scale(1.2)" transform-origin="112 42"/>
+          <use href="#heartShape" x="150" y="35" transform="scale(1.1)" transform-origin="150 35"/>
+          <use href="#heartShape" x="70" y="55" transform="scale(1.0)" transform-origin="70 55"/>
+          <use href="#heartShape" x="153.6" y="61.7" transform="scale(1.28)" transform-origin="153.6 61.7"/>
+          <use href="#heartShape" x="56.9" y="20.4" transform="scale(1.53)" transform-origin="56.9 20.4"/>
+          <use href="#heartShape" x="114.8" y="24.5" transform="scale(1.34)" transform-origin="114.8 24.5"/>
+          <use href="#heartShape" x="130.9" y="18.4" transform="scale(1.53)" transform-origin="130.9 18.4"/>
+          <use href="#heartShape" x="66.4" y="39.8" transform="scale(1.53)" transform-origin="66.4 39.8"/>
+          <use href="#heartShape" x="49.1" y="62.6" transform="scale(1.29)" transform-origin="49.1 62.6"/>
+          <use href="#heartShape" x="145.0" y="16.3" transform="scale(1.08)" transform-origin="145.0 16.3"/>
+          <use href="#heartShape" x="165.8" y="32.2" transform="scale(1.04)" transform-origin="165.8 32.2"/>
+        </g>
+        <g fill="#f7d774">
+          <use href="#heartShape" x="100" y="45" transform="scale(1.0)" transform-origin="100 45"/>
+          <use href="#heartShape" x="130" y="55" transform="scale(0.9)" transform-origin="130 55"/>
+          <use href="#heartShape" x="86.0" y="72.0" transform="scale(1.13)" transform-origin="86.0 72.0"/>
+          <use href="#heartShape" x="165.1" y="44.0" transform="scale(1.5)" transform-origin="165.1 44.0"/>
+          <use href="#heartShape" x="34.1" y="38.8" transform="scale(1.39)" transform-origin="34.1 38.8"/>
+          <use href="#heartShape" x="123.0" y="68.2" transform="scale(1.54)" transform-origin="123.0 68.2"/>
+          <use href="#heartShape" x="133.2" y="40.6" transform="scale(1.1)" transform-origin="133.2 40.6"/>
+          <use href="#heartShape" x="91.4" y="50.4" transform="scale(1.44)" transform-origin="91.4 50.4"/>
+          <use href="#heartShape" x="28.1" y="72.3" transform="scale(1.54)" transform-origin="28.1 72.3"/>
+          <use href="#heartShape" x="112.3" y="63.0" transform="scale(1.12)" transform-origin="112.3 63.0"/>
+        </g>
+
+        <g fill="#e0607e" opacity="0.85">
+          <use href="#heartShape" x="60" y="198" transform="scale(1.1) rotate(20)" transform-origin="60 198"/>
+          <use href="#heartShape" x="130" y="200" transform="scale(0.9) rotate(-15)" transform-origin="130 200"/>
+          <use href="#heartShape" x="150" y="195" transform="scale(1) rotate(30)" transform-origin="150 195"/>
+        </g>
+        <g fill="#f7d774" opacity="0.85">
+          <use href="#heartShape" x="45" y="200" transform="scale(0.8) rotate(-10)" transform-origin="45 200"/>
+        </g>
+
+        <use href="#heartShape" class="falling-heart falling-heart--1" x="50" y="0" fill="#e0607e"/>
+        <use href="#heartShape" class="falling-heart falling-heart--2" x="100" y="0" fill="#f7d774"/>
+        <use href="#heartShape" class="falling-heart falling-heart--3" x="150" y="0" fill="#f2a4b5"/>
+        <use href="#heartShape" class="falling-heart falling-heart--4" x="75" y="0" fill="#e0607e"/>
+      </svg>
+    </div>
+
+    <p class="closing-phrase">Por esto y por muchas cosas más te amo, mi amorcito<br><span class="closing-phrase__name">Maithe</span><br>Este primer año ha sido mucho más bonito contigo. 💛🥹</p>
+
+    <div class="counter" aria-label="Tiempo transcurrido desde el 20 de septiembre de 2025">
+      <div class="counter__unit">
+        <span class="counter__value" id="counter-years">0</span>
+        <span class="counter__label">Años</span>
+      </div>
+      <div class="counter__unit">
+        <span class="counter__value" id="counter-days">0</span>
+        <span class="counter__label">Días</span>
+      </div>
+      <div class="counter__unit">
+        <span class="counter__value" id="counter-hours">00</span>
+        <span class="counter__label">Horas</span>
+      </div>
+      <div class="counter__unit">
+        <span class="counter__value" id="counter-minutes">00</span>
+        <span class="counter__label">Minutos</span>
+      </div>
+      <div class="counter__unit">
+        <span class="counter__value" id="counter-seconds">00</span>
+        <span class="counter__label">Segundos</span>
+      </div>
+    </div>
+    <p class="counter-caption">y seguimos sumando...</p>
+  </section>
+
+</div>
+
+<button class="nav-arrow nav-arrow--prev" id="prevBtn" aria-label="Anterior">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+</button>
+<button class="nav-arrow nav-arrow--next" id="nextBtn" aria-label="Siguiente">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+</button>
+
+<div class="dots" id="dots"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
